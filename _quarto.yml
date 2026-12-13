@@ -1,0 +1,57 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - about.qmd
+  resources:
+    - CNAME
+    - "pdf/**"
+    - "thumbs/**"
+    - "assets/**"
+    - "bdvEE/**"
+    - "clariah-atm/**"
+    - "codingHistoricalOccupations/**"
+    - "FacetCheck/**"
+    - "growthAndInequalty/**"
+    - "iisg/**"
+    - "netwerk-maritieme-bronnen/**"
+    - "replication_map/**"
+    - "template/**"
+    - "stories/**"
+    - "catasto/**"
+    - "strikes/**"
+    - "spanishFluNetherlands/**"
+
+website:
+  title: "dataLegend data stories"
+  description: "Data stories on economic and social history: text, queries and charts over Linked Data, by the IISG and others."
+  site-url: https://stories.datalegend.net
+  repo-url: https://github.com/CLARIAH/wp4-stories
+  repo-actions: [issue]
+  page-navigation: false
+  navbar:
+    left:
+      - href: index.qmd
+        text: Stories
+      - href: about.qmd
+        text: About
+    right:
+      - href: https://datalegend.net
+        text: datalegend.net
+      - icon: github
+        href: https://github.com/CLARIAH/wp4-stories
+        aria-label: This site on GitHub
+  page-footer:
+    left: "dataLegend · part of [CLARIAH](https://www.clariah.nl)"
+    right: "Stories remain the work of their authors · Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles/theme.scss]
+      dark: [cosmo, styles/theme.scss, styles/dark.scss]
+    css: styles/hero.css
+    toc: false
+    link-external-newwindow: true
+    lang: en

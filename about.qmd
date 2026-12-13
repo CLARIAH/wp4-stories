@@ -1,0 +1,38 @@
+---
+title: "About these data stories"
+---
+
+A data story combines a narrative with live queries on Linked Data. Readers see the claims and the
+data behind them together, and can rerun or adapt each query.
+
+## Where they come from
+
+The idea of data stories was developed within [CLARIAH](https://www.clariah.nl), the Dutch research
+infrastructure for the humanities, together with [Triply](https://triply.cc). The first stories, from
+2018, were web pages that ran their queries on dataLegend's data platform as they loaded; they are
+still on this site as *first-generation data stories*. From 2020 most stories were written in the
+story editor of Druid (`druid.datalegend.net`), dataLegend's TriplyDB instance, by researchers of
+the International Institute of Social History (IISG), by students in the Linked Data courses we
+teach, and by projects that used the platform.
+
+## Why snapshots
+
+Druid closed at the end of 2026. Before it did, every public story was checked: queries that broke
+on later versions of the platform were fixed where a small change was enough, and the stories were
+saved as PDF snapshots in December 2026. A story is left out only when its core was lost (most of
+its queries or data no longer existed). Where a later story has the same or a similar name as a
+first-generation one, the later version replaces it.
+
+Three stories were preserved in full, with their data in [DataverseNL](https://dataverse.nl) and
+rerunnable queries on GitHub:
+
+- [Strikes](https://clariah.github.io/datalegend-strikes/page/strikes-story.html)
+- [Labour conflicts](https://clariah.github.io/datalegend-labourconflicts/page/labourconflicts-story.html)
+- [The 'Spanish' flu in the Netherlands](https://clariah.github.io/datalegend-deaths-1910-1920/page/spanish-flu-story.html)
+
+The data of many other stories now lives in the IISG Knowledge Graph on
+[LDMax](https://ldmax.nl/organisaties/iisg).
+
+## Rights
+
+The stories remain the work of their authors, and images in them remain with their sources.

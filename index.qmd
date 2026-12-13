@@ -1,0 +1,397 @@
+---
+pagetitle: "dataLegend · Data stories"
+toc: false
+title-block-banner: false
+page-layout: full
+---
+
+::: {.hero}
+# Data stories
+
+Text, queries and charts over Linked Data on economic and social history: 41 stories by the
+International Institute of Social History (IISG), its students and the projects it hosted.
+
+[IISG research](#iisg){.btn .btn-light} [Student work](#teaching){.btn .btn-outline-light} [Projects](#projects){.btn .btn-outline-light}
+:::
+
+Data stories combine a narrative with live queries on Linked Data, so readers can see, rerun and
+adapt the analysis behind each claim. From 2018 these stories ran on dataLegend's data platform
+Druid. Druid closed at the end of 2026; this page keeps the stories as they were. Most are
+snapshots (PDF) taken in December 2026; three are preserved in full, with their data and queries.
+Where a query no longer worked, it was fixed if a small change was enough; where something could
+not be restored, the story says so. [More about this collection](about.qmd).
+
+## IISG research and demonstrations {#iisg}
+
+Stories by the IISG and its projects, showing what can be done with its collections and datasets.
+
+```{=html}
+<div class="story-grid">
+<article class="story-card" id="IISG--IISG-Finding-Aids"><a class="thumb" href="pdf/IISG/IISG-Finding-Aids.pdf" style="background-image:url('thumbs/IISG--IISG-Finding-Aids.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>IISG Finding Aids</h3>
+<p class="meta">account International Institute of Social History · 2025 · Druid</p>
+<p class="summary">The IISG finding aids as Linked Data, with example questions.</p>
+
+<p class="links"><a href="pdf/IISG/IISG-Finding-Aids.pdf">Read the story (PDF)</a> <span class=meta>(18 pages, 0.5 MB)</span></p>
+<p class="data">Data: IISG/finding-aids</p>
+</div></article>
+<article class="story-card" id="IISG--browsing-the-IISG-knowledge-graph"><a class="thumb" href="pdf/IISG/browsing-the-IISG-knowledge-graph.pdf" style="background-image:url('thumbs/IISG--browsing-the-IISG-knowledge-graph.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Browsing the IISG Knowledge Graph</h3>
+<p class="meta">account International Institute of Social History · 2024 · Druid</p>
+<p class="summary">How to browse the IISG Knowledge Graph: books, photos, persons, archives and datasets.</p>
+
+<p class="links"><a href="pdf/IISG/browsing-the-IISG-knowledge-graph.pdf">Read the story (PDF)</a> <span class=meta>(7 pages, 0.2 MB)</span></p>
+<p class="data">Data: IISG/iisg-kg</p>
+</div></article>
+<article class="story-card" id="IISG--unifying-and-augmenting-metadata-as-LOD"><a class="thumb" href="pdf/IISG/unifying-and-augmenting-metadata-as-LOD.pdf" style="background-image:url('thumbs/IISG--unifying-and-augmenting-metadata-as-LOD.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Unifying and Augmenting Metadata as Linked Open Data</h3>
+<p class="meta">Richard Zijdeman, Ivo Zandhuis, Liliana Melgar · 2023 · Druid</p>
+<p class="summary">Unifying IISG metadata from different formats (such as EAD and MARC) as Linked Open Data.</p>
+<p class="note">One query no longer exists.</p>
+<p class="links"><a href="pdf/IISG/unifying-and-augmenting-metadata-as-LOD.pdf">Read the story (PDF)</a> <span class=meta>(12 pages, 1.2 MB)</span></p>
+<p class="data">Data: IISG/entity-image-recognition, IISG/iisg-kg</p>
+</div></article>
+<article class="story-card" id="IISG--Entity-Recognition-on-Images-using-Yolo"><a class="thumb" href="pdf/IISG/Entity-Recognition-on-Images-using-Yolo.pdf" style="background-image:url('thumbs/IISG--Entity-Recognition-on-Images-using-Yolo.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Entity Recognition on 60 year old images using Yolo</h3>
+<p class="meta">Rinske Zandhuis, Richard Zijdeman · 2023 · Druid</p>
+<p class="summary">Recognising entities on 60-year-old photographs from the IISG collection with YOLO.</p>
+
+<p class="links"><a href="pdf/IISG/Entity-Recognition-on-Images-using-Yolo.pdf">Read the story (PDF)</a> <span class=meta>(10 pages, 1.2 MB)</span></p>
+<p class="data">Data: IISG/entity-image-recognition</p>
+</div></article>
+<article class="story-card" id="IISG--Querying-the-Labour-Conflicts-database"><div class="body">
+<h3>Zoeken naar stakingen in Labour Conflicts database</h3>
+<p class="meta">account International Institute of Social History · 2023 · preserved with its data and queries</p>
+<p class="summary">Searching for strikes in the Labour Conflicts database (in Dutch).</p>
+
+<p class="links"><a href="https://clariah.github.io/datalegend-labourconflicts/page/labourconflicts-story.html">Read the story, with its data and queries</a></p>
+
+</div></article>
+<article class="story-card" id="andb--ANDB-personenzoeker"><a class="thumb" href="pdf/andb/ANDB-personenzoeker.pdf" style="background-image:url('thumbs/andb--ANDB-personenzoeker.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>ANDB personenzoeker</h3>
+<p class="meta">account Project Algemene Nederlandse Diamantbewerkers Bond · 2021 · Druid</p>
+<p class="summary">Search ANDB members by (part of) their name or membership number. The search form is empty until a name or number is filled in.</p>
+
+<p class="links"><a href="pdf/andb/ANDB-personenzoeker.pdf">Read the story (PDF)</a> <span class=meta>(1 pages, 0.0 MB)</span></p>
+<p class="data">Data: andb/ANDB-ADB-all</p>
+</div></article>
+<article class="story-card" id="andb--querying-andb-1"><a class="thumb" href="pdf/andb/querying-andb-1.pdf" style="background-image:url('thumbs/andb--querying-andb-1.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Querying the ANDB</h3>
+<p class="meta">account Project Algemene Nederlandse Diamantbewerkers Bond · 2021 · Druid</p>
+<p class="summary">How to query the diamond workers&#x27; data, following members from apprenticeship to union membership (2021 version).</p>
+
+<p class="links"><a href="pdf/andb/querying-andb-1.pdf">Read the story (PDF)</a> <span class=meta>(14 pages, 5.0 MB)</span></p>
+<p class="data">Data: andb/ANDB-ADB-all</p>
+</div></article>
+<article class="story-card" id="HistoryOfWork--womens-occupations-in-Dutch"><a class="thumb" href="pdf/HistoryOfWork/womens-occupations-in-Dutch.pdf" style="background-image:url('thumbs/HistoryOfWork--womens-occupations-in-Dutch.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Is there a list of Dutch female occupations?</h3>
+<p class="meta">account History of Work · 2021 · Druid</p>
+<p class="summary">Is there a list of Dutch female occupations? An answer from the History of Work data.</p>
+
+<p class="links"><a href="pdf/HistoryOfWork/womens-occupations-in-Dutch.pdf">Read the story (PDF)</a> <span class=meta>(4 pages, 1.2 MB)</span></p>
+<p class="data">Data: HistoryOfWork/historyOfWork-all-latest</p>
+</div></article>
+<article class="story-card" id="andb--data-model"><a class="thumb" href="pdf/andb/data-model.pdf" style="background-image:url('thumbs/andb--data-model.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Overzicht van het data model van de ANDB</h3>
+<p class="meta">account Project Algemene Nederlandse Diamantbewerkers Bond · 2021 · Druid</p>
+<p class="summary">Overview of the data model developed for the ANDB datasets.</p>
+
+<p class="links"><a href="pdf/andb/data-model.pdf">Read the story (PDF)</a> <span class=meta>(3 pages, 1.9 MB)</span></p>
+
+</div></article>
+<article class="story-card" id="first--replication_map"><a class="thumb" href="replication_map/" style="background-image:url('/assets/imgs/map.png');background-size:contain;background-position:center" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Linked Data replication of historical GIS</h3>
+<p class="meta">2021 · first-generation data story</p>
+<p class="summary">Replicating a historical GIS map with open Linked Data on Dutch municipalities.</p>
+<p class="note">Its queries ran live on Druid and no longer run; the text remains.</p>
+<p class="links"><a href="replication_map/">Open the first version</a></p>
+
+</div></article>
+<article class="story-card" id="IISG--film-records-search-vs-LOD"><a class="thumb" href="pdf/IISG/film-records-search-vs-LOD.pdf" style="background-image:url('thumbs/IISG--film-records-search-vs-LOD.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Heterogeneity in representations of IISG film meta-data</h3>
+<p class="meta">account International Institute of Social History · 2020 · Druid</p>
+<p class="summary">How IISG film metadata is represented, in the search interface and in Linked Open Data.</p>
+
+<p class="links"><a href="pdf/IISG/film-records-search-vs-LOD.pdf">Read the story (PDF)</a> <span class=meta>(27 pages, 2.6 MB)</span></p>
+<p class="data">Data: IISG/iisg-kg</p>
+</div></article>
+<article class="story-card" id="HistoryOfWork--historyOfWork"><a class="thumb" href="pdf/HistoryOfWork/historyOfWork.pdf" style="background-image:url('thumbs/HistoryOfWork--historyOfWork.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>History of Work: a Linked Open Data collection of historical occupations and occupational measures</h3>
+<p class="meta">account History of Work · 2020 · Druid</p>
+<p class="summary">The History of Work collection of historical occupations, HISCO codes and occupational measures as Linked Open Data.</p>
+<p class="note">The HISCO tree block no longer has a saved query.</p>
+<p class="links"><a href="pdf/HistoryOfWork/historyOfWork.pdf">Read the story (PDF)</a> <span class=meta>(3 pages, 1.8 MB)</span></p>
+<p class="data">Data: HistoryOfWork/HISCO-latest, HistoryOfWork/historyOfWork-all-latest</p>
+</div></article>
+<article class="story-card" id="dataLegend--strikes"><div class="body">
+<h3>Strikes: collective action in times of economic progress?</h3>
+<p class="meta">account dataLegend · 2020 · preserved with its data and queries</p>
+<p class="summary">Do strikes occur most often during crises, or in the prosperous years after? Dutch strikes from the IISG strikes database.</p>
+
+<p class="links"><a href="https://clariah.github.io/datalegend-strikes/page/strikes-story.html">Read the story, with its data and queries</a></p>
+
+</div></article>
+<article class="story-card" id="dataLegend--catasto"><a class="thumb" href="pdf/dataLegend/catasto.pdf" style="background-image:url('thumbs/dataLegend--catasto.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>The Florentine Catasto of 1427</h3>
+<p class="meta">account dataLegend · 2020 · Druid</p>
+<p class="summary">Wealth, households and occupations in Florence and its countryside, from the tax assessment of 1427.</p>
+
+<p class="links"><a href="pdf/dataLegend/catasto.pdf">Read the story (PDF)</a> <span class=meta>(7 pages, 1.0 MB)</span></p>
+<p class="data">Data: dataLegend/Catasto</p>
+</div></article>
+<article class="story-card" id="andb--querying-andb"><a class="thumb" href="pdf/andb/querying-andb.pdf" style="background-image:url('thumbs/andb--querying-andb.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Querying the ANDB</h3>
+<p class="meta">account Project Algemene Nederlandse Diamantbewerkers Bond · 2020 · Druid</p>
+<p class="summary">How to query the facets of the diamond workers&#x27; union (ANDB) dataset (2020 version).</p>
+
+<p class="links"><a href="pdf/andb/querying-andb.pdf">Read the story (PDF)</a> <span class=meta>(3 pages, 1.4 MB)</span></p>
+<p class="data">Data: andb/andb</p>
+</div></article>
+<article class="story-card" id="first--iisg--collection-stories"><a class="thumb" href="iisg/collection-stories/" style="background-image:url('/assets/imgs/iisg.jpg');background-size:contain;background-position:center" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>IISG collection stories</h3>
+<p class="meta">2019 · first-generation data story</p>
+<p class="summary">Stories from the IISG collections told with the IISG Knowledge Graph.</p>
+<p class="note">Its queries ran live on Druid; it still worked in December 2026 and was saved as PDF.</p>
+<p class="links"><a href="iisg/collection-stories/">Open the first version</a> <a href="pdf/first/iisg/collection-stories.pdf">snapshot (PDF)</a> <span class=meta>(2 pages)</span></p>
+
+</div></article>
+<article class="story-card" id="first--growthAndInequalty"><a class="thumb" href="growthAndInequalty/" style="background-image:url('/assets/imgs/Growth-Inequality.jpg');background-size:contain;background-position:center" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Growth and inequality</h3>
+<p class="meta">2018 · first-generation data story</p>
+<p class="summary">Why are some countries rich and others poor? Long-term economic growth from the Clio-Infra data.</p>
+<p class="note">Its queries ran live on Druid and no longer run; the text remains.</p>
+<p class="links"><a href="growthAndInequalty/">Open the first version</a></p>
+
+</div></article>
+<article class="story-card" id="first--codingHistoricalOccupations"><a class="thumb" href="codingHistoricalOccupations/" style="background-image:url('/assets/imgs/work.png');background-size:contain;background-position:center" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>The value of occupations</h3>
+<p class="meta">2018 · first-generation data story</p>
+<p class="summary">Determining &#x27;high&#x27; and &#x27;low&#x27; occupations in the historical occupational structure.</p>
+<p class="note">Its queries ran live on Druid and no longer run; the text remains.</p>
+<p class="links"><a href="codingHistoricalOccupations/">Open the first version</a></p>
+
+</div></article>
+<article class="story-card" id="first--stories--swedish_hisco_codes"><div class="body">
+<h3>Querying occupational codes in multiple languages</h3>
+<p class="meta">2018 · first-generation data story</p>
+<p class="summary">HISCO occupational codes across languages, written as a Markdown data story.</p>
+<p class="note">Its queries ran live on Druid and no longer run; the text remains.</p>
+<p class="links"><a href="https://github.com/CLARIAH/wp4-stories/blob/master/stories/swedish_hisco_codes.md">Open the first version (Markdown, on GitHub)</a></p>
+
+</div></article>
+<article class="story-card" id="first--iisg--andb-kg"><a class="thumb" href="iisg/andb-kg/" style="background-image:url('/assets/imgs/andb-logo200.png');background-size:contain;background-position:center" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>IISG Knowledge Graph: diamond workers</h3>
+<p class="meta">2018 · first-generation data story</p>
+<p class="summary">The diamond workers&#x27; union (ANDB) data in the IISG Knowledge Graph.</p>
+<p class="note">Its queries ran live on Druid and no longer run; the text remains.</p>
+<p class="links"><a href="iisg/andb-kg/">Open the first version</a></p>
+
+</div></article>
+<article class="story-card" id="first--iisg--collections-data-quality"><a class="thumb" href="iisg/collections-data-quality/" style="background-image:url('https://images.unsplash.com/photo-1488229297570-58520851e868?ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&amp;ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=1738&amp;q=80');background-size:contain;background-position:center" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>IISG Knowledge Graph: data quality</h3>
+<p class="meta">2018 · first-generation data story</p>
+<p class="summary">The quality of the IISG Knowledge Graph, compared with a version from 2017.</p>
+<p class="note">Its queries ran live on Druid; two pages still worked in December 2026 and were saved as PDF.</p>
+<p class="links"><a href="iisg/collections-data-quality/">Open the first version</a> <a href="pdf/first/iisg/collections-data-quality/page/qc-1-person-entities.pdf">snapshot of qc-1-person-entities (PDF)</a> <span class=meta>(1 pages)</span> <a href="pdf/first/iisg/collections-data-quality/page/qi-1-datetime.pdf">snapshot of qi-1-datetime (PDF)</a> <span class=meta>(2 pages)</span></p>
+
+</div></article>
+</div>
+```
+
+## Student work {#teaching}
+
+Data stories written by students in the Linked Data courses we teach, most recently in the course Data Management for Historians, hosted by the Posthumus Institute. Each one is kept as it was handed in.
+
+```{=html}
+<h3 class="story-year">2026</h3>
+<div class="story-grid">
+<article class="story-card" id="MichalLyso--Assignment2MoravianDenominationsSlavehol"><a class="thumb" href="pdf/MichalLyso/Assignment2MoravianDenominationsSlavehol.pdf" style="background-image:url('thumbs/MichalLyso--Assignment2MoravianDenominationsSlavehol.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>The Moravian Church, Slavery, and Manumission in Paramaribo, 1828–1847</h3>
+<p class="meta">Michal Lyso, Kasper Veldhuis, Nino Jovičinac · 2026 · Druid</p>
+<p class="summary">The Moravian Church, slavery and manumission in Paramaribo, 1828-1847.</p>
+
+<p class="links"><a href="pdf/MichalLyso/Assignment2MoravianDenominationsSlavehol.pdf">Read the story (PDF)</a> <span class=meta>(16 pages, 0.4 MB)</span></p>
+<p class="data">Data: Posthumus/Paramaribo-Ward-Registers-1828-1847</p>
+</div></article>
+<article class="story-card" id="EmmaZijp--Ethnicity-and-slave-ownership-the-tempor"><a class="thumb" href="pdf/EmmaZijp/Ethnicity-and-slave-ownership-the-tempor.pdf" style="background-image:url('thumbs/EmmaZijp--Ethnicity-and-slave-ownership-the-tempor.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Ethnicity and slave ownership: the temporal and spatial distribution of enslavers in Paramaribo (1837-1846)</h3>
+<p class="meta">Sam Remie, Bart van Duijvenbode, Emma Zijp · 2026 · Druid</p>
+<p class="summary">Ethnicity and slave ownership: where and when enslavers lived in Paramaribo, 1837-1846.</p>
+
+<p class="links"><a href="pdf/EmmaZijp/Ethnicity-and-slave-ownership-the-tempor.pdf">Read the story (PDF)</a> <span class=meta>(18 pages, 3.4 MB)</span></p>
+<p class="data">Data: Posthumus/Paramaribo-Ward-Registers-1828-1847</p>
+</div></article>
+<article class="story-card" id="EvelineDenHollander--Wagenwegstraat-190---Paramaribo-1846"><a class="thumb" href="pdf/EvelineDenHollander/Wagenwegstraat-190---Paramaribo-1846.pdf" style="background-image:url('thumbs/EvelineDenHollander--Wagenwegstraat-190---Paramaribo-1846.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Life on the Wagenwegstraat B190 in 1846</h3>
+<p class="meta">account EvelineDenHollander · 2026 · Druid</p>
+<p class="summary">Life at one address, Wagenwegstraat B190, Paramaribo, in 1846.</p>
+
+<p class="links"><a href="pdf/EvelineDenHollander/Wagenwegstraat-190---Paramaribo-1846.pdf">Read the story (PDF)</a> <span class=meta>(17 pages, 3.2 MB)</span></p>
+<p class="data">Data: Posthumus/Paramaribo-Ward-Registers-1828-1847</p>
+</div></article>
+<article class="story-card" id="KrisSturkenboom--Data-story"><a class="thumb" href="pdf/KrisSturkenboom/Data-story.pdf" style="background-image:url('thumbs/KrisSturkenboom--Data-story.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Beroepen in Paramaribo</h3>
+<p class="meta">Pim Bos, Roel Hendriks, Kris Sturkenboom · 2026 · Druid</p>
+<p class="summary">Occupations in Paramaribo (in Dutch).</p>
+<p class="note">One query no longer exists.</p>
+<p class="links"><a href="pdf/KrisSturkenboom/Data-story.pdf">Read the story (PDF)</a> <span class=meta>(12 pages, 0.2 MB)</span></p>
+<p class="data">Data: Posthumus/Paramaribo-Ward-Registers-1828-1847</p>
+</div></article>
+</div>
+```
+
+```{=html}
+<h3 class="story-year">2025</h3>
+<div class="story-grid">
+<article class="story-card" id="Posthumus--Changes-in-Gender-Distribution-of-Regist"><a class="thumb" href="pdf/Posthumus/Changes-in-Gender-Distribution-of-Regist.pdf" style="background-image:url('thumbs/Posthumus--Changes-in-Gender-Distribution-of-Regist.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Changes in Registered Gender Distribution of Heads of Household in the Wards of Paramaribo, 1842–1845</h3>
+<p class="meta">account Posthumus · 2025 · Druid</p>
+<p class="summary">The registered gender of heads of household in the wards of Paramaribo, 1842-1845.</p>
+
+<p class="links"><a href="pdf/Posthumus/Changes-in-Gender-Distribution-of-Regist.pdf">Read the story (PDF)</a> <span class=meta>(11 pages, 28.2 MB)</span></p>
+<p class="data">Data: Posthumus/Paramaribo-Ward-Registers-1828-1847, RJM/Paramaribo-Ward-Registers-1828-1847</p>
+</div></article>
+<article class="story-card" id="Posthumus--Data-Management"><a class="thumb" href="pdf/Posthumus/Data-Management.pdf" style="background-image:url('thumbs/Posthumus--Data-Management.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Changes in Religion in Paramaribo&#x27;s Districts, 1828 - 1847</h3>
+<p class="meta">Béla Boxman, Yijia Liu, Linda Robertus, Iris van Vlimmeren · 2025 · Druid</p>
+<p class="summary">Changes in religion in Paramaribo&#x27;s districts, 1828-1847.</p>
+
+<p class="links"><a href="pdf/Posthumus/Data-Management.pdf">Read the story (PDF)</a> <span class=meta>(12 pages, 1.4 MB)</span></p>
+<p class="data">Data: Posthumus/Paramaribo-Ward-Registers-1828-1847</p>
+</div></article>
+<article class="story-card" id="Posthumus--A-repartition-of-Paramaribo-1837-1847"><a class="thumb" href="pdf/Posthumus/A-repartition-of-Paramaribo-1837-1847.pdf" style="background-image:url('thumbs/Posthumus--A-repartition-of-Paramaribo-1837-1847.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>A Demographic Repartition of Enslaved People Living in Paramaribo, 1837-1847</h3>
+<p class="meta">Gerry Rogers, Isa Maria Liz, Teun van Kasteel, Camille Le Brettevillois · 2025 · Druid</p>
+<p class="summary">A demographic repartition of enslaved people living in Paramaribo, 1837-1847.</p>
+
+<p class="links"><a href="pdf/Posthumus/A-repartition-of-Paramaribo-1837-1847.pdf">Read the story (PDF)</a> <span class=meta>(9 pages, 8.6 MB)</span></p>
+<p class="data">Data: Posthumus/Paramaribo-Ward-Registers-1828-1847, RJM/Paramaribo-Ward-Registers-1828-1847</p>
+</div></article>
+<article class="story-card" id="Posthumus--Sacred-Spaces-The-Religious-Landscape-of"><a class="thumb" href="pdf/Posthumus/Sacred-Spaces-The-Religious-Landscape-of.pdf" style="background-image:url('thumbs/Posthumus--Sacred-Spaces-The-Religious-Landscape-of.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Sacred Spaces: The Religious Landscape of Paramaribo, 1828–1847</h3>
+<p class="meta">Nadeche Diepgrond, Nicole Borginho, Santiago Suárez, Tom Hacha · 2025 · Druid</p>
+<p class="summary">The religious landscape of Paramaribo, 1828-1847.</p>
+
+<p class="links"><a href="pdf/Posthumus/Sacred-Spaces-The-Religious-Landscape-of.pdf">Read the story (PDF)</a> <span class=meta>(7 pages, 9.4 MB)</span></p>
+<p class="data">Data: Posthumus/Paramaribo-Ward-Registers-1828-1847</p>
+</div></article>
+<article class="story-card" id="Posthumus--Religion-per-Neighbourhood-Paramaribo"><a class="thumb" href="pdf/Posthumus/Religion-per-Neighbourhood-Paramaribo.pdf" style="background-image:url('thumbs/Posthumus--Religion-per-Neighbourhood-Paramaribo.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Spatial Distribution of Religion in Paramaribo in the year 1841</h3>
+<p class="meta">account Posthumus · 2025 · Druid</p>
+<p class="summary">The spatial distribution of religions in Paramaribo in 1841, from the ward registers.</p>
+
+<p class="links"><a href="pdf/Posthumus/Religion-per-Neighbourhood-Paramaribo.pdf">Read the story (PDF)</a> <span class=meta>(24 pages, 64.4 MB)</span></p>
+<p class="data">Data: Posthumus/Paramaribo-Ward-Registers-1828-1847</p>
+</div></article>
+</div>
+```
+
+```{=html}
+<h3 class="story-year">2024</h3>
+<div class="story-grid">
+<article class="story-card" id="Posthumus--What-can-we-learn-from-the-ANDB-database"><a class="thumb" href="pdf/Posthumus/What-can-we-learn-from-the-ANDB-database.pdf" style="background-image:url('thumbs/Posthumus--What-can-we-learn-from-the-ANDB-database.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>What can we learn from the ANDB database about women involvement prior and following the first wave of feminism in the Netherlands?</h3>
+<p class="meta">account Posthumus · 2024 · Druid</p>
+<p class="summary">What the ANDB data tell about women&#x27;s work among diamond workers around the first feminist wave.</p>
+<p class="note">One block fails on Druid&#x27;s current query engine.</p>
+<p class="links"><a href="pdf/Posthumus/What-can-we-learn-from-the-ANDB-database.pdf">Read the story (PDF)</a> <span class=meta>(2 pages, 0.0 MB)</span></p>
+<p class="data">Data: andb/ANDB-ADB-all</p>
+</div></article>
+</div>
+```
+
+```{=html}
+<h3 class="story-year">2021</h3>
+<div class="story-grid">
+<article class="story-card" id="segerinkj--Heightening-occupations-1"><a class="thumb" href="pdf/segerinkj/Heightening-occupations-1.pdf" style="background-image:url('thumbs/segerinkj--Heightening-occupations-1.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>A long-term exploratory analysis of male stature and occupation in microHeights, 1720-1910</h3>
+<p class="meta">Nick Van den Broeck, Jasper Segerink, Christophe De Coster · 2021 · Druid</p>
+<p class="summary">Male stature and occupation in microHeights, 1720-1910.</p>
+
+<p class="links"><a href="pdf/segerinkj/Heightening-occupations-1.pdf">Read the story (PDF)</a> <span class=meta>(11 pages, 1.6 MB)</span> <a href="pdf/VDucatteeuw/Heightening-occupations-1.pdf">copy in account VDucatteeuw</a> <span class=meta>(11 pages)</span></p>
+<p class="data">Data: dataLegend/microHeights</p>
+</div></article>
+<article class="story-card" id="GordijnF--Opdracht2Datamanagement"><a class="thumb" href="pdf/GordijnF/Opdracht2Datamanagement.pdf" style="background-image:url('thumbs/GordijnF--Opdracht2Datamanagement.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Ontwikkeling van lichaamslengte in 19e-eeuws Portugal per beroepsgroep</h3>
+<p class="meta">Florian Herrendorf, Femke Gordijn · 2021 · Druid</p>
+<p class="summary">Body height in 19th-century Portugal by occupational group (microHeights).</p>
+<p class="note">Three queries no longer exist.</p>
+<p class="links"><a href="pdf/GordijnF/Opdracht2Datamanagement.pdf">Read the story (PDF)</a> <span class=meta>(10 pages, 2.0 MB)</span></p>
+<p class="data">Data: IISG/jobHoard, dataLegend/microHeights</p>
+</div></article>
+</div>
+```
+
+## Projects hosted on dataLegend {#projects}
+
+Research projects and workshops that used dataLegend to publish and explore their data.
+
+```{=html}
+<div class="story-grid">
+<article class="story-card" id="Joe--usecase-queries"><a class="thumb" href="pdf/Joe/usecase-queries.pdf" style="background-image:url('thumbs/Joe--usecase-queries.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>usecase-queries</h3>
+<p class="meta">account Joe · 2024 · Druid</p>
+<p class="summary">Example queries on the contexts in a use-case dataset.</p>
+
+<p class="links"><a href="pdf/Joe/usecase-queries.pdf">Read the story (PDF)</a> <span class=meta>(3 pages, 0.1 MB)</span> <a href="pdf/JR/usecase-queries.pdf">copy in account JR</a> <span class=meta>(3 pages)</span></p>
+<p class="data">Data: JR/usecase-dataset-1, JR/usecase-dataset-rdfs-1</p>
+</div></article>
+<article class="story-card" id="fair-paper-project--The-Spanish-Flu-Epidemic-in-NL"><div class="body">
+<h3>The &#x27;Spanish&#x27; Flu Epidemic in The Netherlands 1918-19</h3>
+<p class="meta">account FAIR Paper Project · 2023 · preserved with its data and queries</p>
+<p class="summary">The spatial, temporal and social distribution of the 1918-19 flu epidemic in the Netherlands.</p>
+
+<p class="links"><a href="https://clariah.github.io/datalegend-deaths-1910-1920/page/spanish-flu-story.html">Read the story, with its data and queries</a></p>
+
+</div></article>
+<article class="story-card" id="fair-paper-project--fair-paper-manual"><a class="thumb" href="pdf/fair-paper-project/fair-paper-manual.pdf" style="background-image:url('thumbs/fair-paper-project--fair-paper-manual.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>How To Write a Clariah FAIR Paper</h3>
+<p class="meta">Kathrin Dentler, Tatiana Ronzhina, Wouter Beek, Auke Rijpma, Rick Mourits · 2023 · Druid</p>
+<p class="summary">How to write a CLARIAH FAIR paper as a data story.</p>
+
+<p class="links"><a href="pdf/fair-paper-project/fair-paper-manual.pdf">Read the story (PDF)</a> <span class=meta>(12 pages, 1.0 MB)</span> <a href="pdf/auke/fair-paper-manual.pdf">copy in account auke</a> <span class=meta>(8 pages)</span> <a href="pdf/SemDH-2024/fair-paper-manual.pdf">copy in account SemDH-2024</a> <span class=meta>(13 pages)</span></p>
+<p class="data">Data: IISG/iisg-kg</p>
+</div></article>
+<article class="story-card" id="CLARIAH-VL--Ghent-Gazetteer"><a class="thumb" href="pdf/CLARIAH-VL/Ghent-Gazetteer.pdf" style="background-image:url('thumbs/CLARIAH-VL--Ghent-Gazetteer.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Ghent Gazetteer</h3>
+<p class="meta">Vincent Ducatteeuw · 2023 · Druid</p>
+<p class="summary">Demonstration of the Ghent Gazetteer: historical streets of Ghent as Linked Open Data.</p>
+<p class="note">One block finds nothing: the police quarters are no longer in the data.</p>
+<p class="links"><a href="pdf/CLARIAH-VL/Ghent-Gazetteer.pdf">Read the story (PDF)</a> <span class=meta>(9 pages, 1.2 MB)</span></p>
+<p class="data">Data: CLARIAH-VL/Ghent-Gazetteer</p>
+</div></article>
+<article class="story-card" id="vanoortt--Paramaribo-wijkregister-1846"><a class="thumb" href="pdf/vanoortt/Paramaribo-wijkregister-1846.pdf" style="background-image:url('thumbs/vanoortt--Paramaribo-wijkregister-1846.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Paramaribo wijkregister 1846</h3>
+<p class="meta">Thunnis van Oort · 2022 · Druid</p>
+<p class="summary">The &#x27;wijkregister&#x27; of Paramaribo 1846: creating a social map of a colonial city.</p>
+<p class="note">Four blocks fail on Druid&#x27;s current query engine.</p>
+<p class="links"><a href="pdf/vanoortt/Paramaribo-wijkregister-1846.pdf">Read the story (PDF)</a> <span class=meta>(12 pages, 3.5 MB)</span></p>
+<p class="data">Data: vanoortt/Paramaribo-wijkregister-1846</p>
+</div></article>
+<article class="story-card" id="UtrillaGuerreroC--PLAYFAIR"><a class="thumb" href="pdf/UtrillaGuerreroC/PLAYFAIR.pdf" style="background-image:url('thumbs/UtrillaGuerreroC--PLAYFAIR.jpg')" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>PLAYFAIR-KG</h3>
+<p class="meta">Carlos Utrilla Guerrero, Vincent Emonet · 2022 · Druid</p>
+<p class="summary">Building and visualising FAIR data for traditional games.</p>
+
+<p class="links"><a href="pdf/UtrillaGuerreroC/PLAYFAIR.pdf">Read the story (PDF)</a> <span class=meta>(22 pages, 2.7 MB)</span></p>
+<p class="data">Data: UtrillaGuerreroC/playfair</p>
+</div></article>
+<article class="story-card" id="first--clariah-atm"><a class="thumb" href="clariah-atm/" style="background-image:url('/assets/imgs/atm-screen-logo.png');background-size:contain;background-position:center" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>Amsterdam Time Machine demonstrator</h3>
+<p class="meta">2019 · first-generation data story</p>
+<p class="summary">Time travel through Amsterdam with linguistic, entertainment and social-economic data.</p>
+<p class="note">Its queries ran live on Druid and no longer run; the text remains.</p>
+<p class="links"><a href="clariah-atm/">Open the first version</a></p>
+
+</div></article>
+<article class="story-card" id="first--netwerk-maritieme-bronnen"><a class="thumb" href="netwerk-maritieme-bronnen/" style="background-image:url('/assets/imgs/netwerk-maritieme-bronnen.png');background-size:contain;background-position:center" aria-hidden="true" tabindex="-1"></a><div class="body">
+<h3>&#x27;t Vliegend Hart (Netwerk Maritieme Bronnen)</h3>
+<p class="meta">2018 · first-generation data story</p>
+<p class="summary">Demonstration for the Netwerk Maritieme Bronnen: the VOC ship &#x27;t Vliegend Hart, from 1730.</p>
+<p class="note">Its queries ran live on Druid and no longer run; the text remains.</p>
+<p class="links"><a href="netwerk-maritieme-bronnen/">Open the first version</a></p>
+
+</div></article>
+</div>
+```
+
